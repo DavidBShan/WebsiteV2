@@ -75,7 +75,7 @@ export const lifeCaptions: Record<string, string> = {
   "IMG_1084.jpg": "Crayfish in Shanghai",
   "IMG_1208.jpg": "WC 2026 Switzerland vs Argentina",
   "IMG_1524.jpg": "Bryce Canyon",
-  "IMG_1550.jpg": "Top of Angel's Landing",
+  "IMG_1541.jpg": "Angel's Landing",
   "IMG_1584.jpg": "Sequoia",
   "IMG_1795 (1).jpeg": "Yosemite",
   "IMG_4129 2.jpg": "Tomahawk at Niku Steakhouse",
