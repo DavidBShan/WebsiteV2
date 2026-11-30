@@ -14,6 +14,7 @@ const currentlyReading = [
     title: "Reinforcement Learning: An Introduction",
     author: "Richard Sutton & Andrew Barto",
   },
+  { title: "The Intelligent Investor", author: "Benjamin Graham" },
 ];
 
 const finished = [
