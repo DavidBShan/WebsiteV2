@@ -8,17 +8,16 @@ const THINK_DIFFERENT_AUDIO_URL =
   "https://rjdgugnxm7szh20r.public.blob.vercel-storage.com/Apple%20_Think%20Different_%20%28Steve%20Jobs%20narrated%29%20%5BcpzvwkR1RYU%5D.mp3";
 
 const currentlyReading = [
-  { title: "The Hunchback of Notre Dame", author: "Victor Hugo" },
   { title: "Gödel, Escher, Bach", author: "Douglas Hofstadter" },
   {
     title: "Reinforcement Learning: An Introduction",
     author: "Richard Sutton & Andrew Barto",
   },
   { title: "The Intelligent Investor", author: "Benjamin Graham" },
-  { title: "Surely You're Joking, Mr. Feynman!", author: "Richard Feynman" },
 ];
 
 const finished = [
+  { title: "Surely You're Joking, Mr. Feynman!", author: "Richard Feynman" },
   { title: "Kitchen Confidential", author: "Anthony Bourdain" },
   { title: "The Catcher in the Rye", author: "J. D. Salinger" },
   { title: "To Kill a Mockingbird", author: "Harper Lee" },
