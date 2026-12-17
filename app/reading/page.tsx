@@ -14,6 +14,7 @@ const currentlyReading = [
     author: "Richard Sutton & Andrew Barto",
   },
   { title: "The Intelligent Investor", author: "Benjamin Graham" },
+  { title: "Anna Karenina", author: "Leo Tolstoy" },
 ];
 
 const finished = [
