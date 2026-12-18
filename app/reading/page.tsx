@@ -18,6 +18,10 @@ const currentlyReading = [
 ];
 
 const finished = [
+  {
+    title: "Advanced Portfolio Management",
+    author: "Giuseppe A. Paleologo",
+  },
   { title: "Surely You're Joking, Mr. Feynman!", author: "Richard Feynman" },
   { title: "Kitchen Confidential", author: "Anthony Bourdain" },
   { title: "The Catcher in the Rye", author: "J. D. Salinger" },
